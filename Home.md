@@ -5,3 +5,4 @@
 
 [c. Os Arquivos index.py e app.py](https://docs.google.com/document/d/1LYheYXtszjgYUM619um4dwwvzZE3JusZACyDkmPLqEU/edit?usp=sharing)
 
+[d. Sidebar](https://docs.google.com/document/d/1VM1LOw3CTXtSXxKK8i5i_pJ-wguO64-Gb9iucR-4-kU/edit?usp=sharing)
