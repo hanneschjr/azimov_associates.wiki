@@ -11,6 +11,6 @@
 
 [f. Callbakcs do Pjt](https://docs.google.com/document/d/1SkTXHY66jHka4FvzSDoOOw_9OXpVkb1Y1yONM_Fce9w/edit?usp=sharing)
 
-[g. Módulo Utils](https://docs.google.com/document/d/1UQPqHhi2UA0Tp-63r9flVvcMMFx2yzmPz018HHWqISc/edit?usp=sharing)
+[g. Validação e Módulo Utils](https://docs.google.com/document/d/1UQPqHhi2UA0Tp-63r9flVvcMMFx2yzmPz018HHWqISc/edit?usp=sharing)
 
 
